@@ -1,0 +1,128 @@
+/* Container général */
+.appointment-container {
+  background: #ffffff;
+  border-radius: 50px;
+  border: 0.2px solid rgb(160, 160, 160);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 40px;
+  margin-top: 40px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.appointment-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Titres */
+.appointment-container h2 {
+  color: #418bfa;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.appointment-container h3 {
+  font-size: 28px;
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+.appointment-container h5 {
+  font-size: 18px;
+  color: #6c757d;
+}
+
+/* Formulaire */
+.appointment-container form .input-group {
+  margin-bottom: 15px;
+}
+.appointment-container form .form-control {
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+}
+.appointment-container form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 10px rgba(13,110,253,0.2);
+  outline: none;
+}
+
+/* Input group icons */
+.input-group-text {
+  background: #f1f5f9;
+  border: 1px solid #dee2e6;
+  border-radius: 10px 0 0 10px;
+  color: #0d6efd;
+}
+
+/* Checkbox & radio */
+.form-check-input:checked {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+.form-check-label {
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+.icon-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #007bff; /* bleu bootstrap */
+  color: #fff; /* icône en blanc */
+  margin-right: 10px; /* espace avec le texte */
+  font-size: 16px;
+}
+
+
+/* Textarea */
+textarea.form-control {
+  resize: none;
+  border-radius: 10px;
+}
+
+/* Bouton */
+.btn-primary {
+  background: linear-gradient(45deg, #0d6efd, #6610f2);
+  border: none;
+  padding: 10px 35px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(104, 189, 243, 0.927);
+}
+
+/* Section image / info */
+.col-md-5 h3, .col-md-5 h5 {
+  text-align: center;
+}
+.col-md-5 p {
+  color: #6c757d;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+}
+.col-md-5 img {
+  border-radius: 20px;
+  max-width: 100%;
+  transition: transform 0.3s ease;
+}
+.col-md-5 img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+  .appointment-container {
+    padding: 20px;
+  }
+  .appointment-container h2 {
+    font-size: 22px;
+  }
+}

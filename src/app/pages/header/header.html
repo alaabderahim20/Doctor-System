@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+  <div class="container-fluid">
+    <!-- Logo / Brand -->
+    <a class="navbar-brand fw-bold" href="#">Doctor System</a>
+
+    <!-- Toggle button (mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a routerLink="/Dashboard" class="nav-link" routerLink="/Dashboard">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/appointments" class="nav-link" routerLink="/appointment">Appointment List</a>
+        </li>
+
+         <li class="nav-item">
+          <a routerLink="/patient" class="nav-link" routerLink="/patient">Patient List </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/new-appointment" class="nav-link" routerLink="/new">New Appointment</a>
+        </li>
+        <li class="nav-item d-flex align-items-center ms-2">
+          <button routerLink="/login" class="btn btn-danger btn-sm logout-btn">
+            Logout
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid">
+    <router-outlet></router-outlet>
+</div>

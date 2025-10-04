@@ -1,0 +1,37 @@
+<app-header></app-header>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4 fw-bold text-primary">
+    <i class="fa fa-user-md me-2"></i> Appointment Details
+  </h2>
+
+  <div *ngIf="appointment; else loading">
+    <div class="card shadow-lg border-0 rounded-3">
+      <div class="card-body">
+        <h4 class="card-title text-primary mb-3">
+          <i class="fa fa-calendar-check me-2"></i> Appointment #{{ appointment.appointmentNo }}
+        </h4>
+
+        <p><strong>Appointment ID:</strong> {{ appointment.appointmentId }}</p>
+        <p><strong>Patient ID:</strong> {{ appointment.patientId }}</p>
+        <p><strong>Date:</strong> {{ appointment.appointmentDate | date:'fullDate' }}</p>
+        <p><strong>Time:</strong> {{ appointment.appointmentTime }}</p>
+        <p><strong>First Visit:</strong> 
+          <span class="badge bg-success" *ngIf="appointment.isFirstVisit">Yes</span>
+          <span class="badge bg-secondary" *ngIf="!appointment.isFirstVisit">No</span>
+        </p>
+        <p><strong>Notes:</strong> {{ appointment.naration }}</p>
+        <p><strong>Status:</strong> 
+          <span class="badge bg-success" *ngIf="appointment.isDone">Completed</span>
+          <span class="badge bg-warning text-dark" *ngIf="!appointment.isDone">Pending</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #loading>
+    <div class="text-center text-muted">
+      <i class="fa fa-spinner fa-spin"></i> Loading appointment details...
+    </div>
+  </ng-template>
+</div>

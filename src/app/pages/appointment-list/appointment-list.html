@@ -1,0 +1,58 @@
+
+<app-header></app-header>
+<div class="container mt-5">
+  <h2 class="text-center mb-4 fw-bold text-primary">
+    <i class="fa fa-calendar-check me-2"></i> Appointment booking
+  </h2>
+
+
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-8">
+      <div class="input-group">
+        <input type="text" class="form-control form-control-lg shadow-sm rounded-pill" placeholder="🔍 Search for a appointment ...">
+        <button class="btn btn-primary btn-lg rounded-pill ms-n3" type="button" >
+          <i class="fa fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Boutons filtre -->
+  <div class="text-center mb-4">
+    <button class="btn btn-outline-primary me-2" (click)="getAllAppointment()" id="btnAll">All</button>
+    <button class="btn btn-outline-success" (click)="getAllTodayAppointment()">Today</button>
+  </div>
+
+  <div class="row g-4" id="appointmentsContainer">
+    <div class="col-md-4 appointment-card" *ngFor="let item of appointmentList">
+      <div class="card shadow-lg rounded-4 h-100 border-0">
+        <div class="card-body text-center p-4">
+          <div class="avatar mb-3">
+            <i class="fa fa-user-circle fa-4x text-primary"></i>
+          </div>
+          <h5 class="fw-bold mb-1">{{ item.name }}</h5>
+
+          <p class="text-muted mb-2">{{item.appointmentId}}</p>
+          <p class="mb-2"> {{ item.appointmentDate | date: 'dd-MM-yyyy' }} </p>
+          <p class="mb-2"><i class="fa fa-clock me-2 text-info"></i>{{ item.appointmentTime }}</p>
+
+          <div class="widget-49-meeting-action mt-3">
+            <button class="btn btn-sm btn-success me-2" *ngIf="item.isDone">Done</button>
+            <button class="btn btn-sm btn-outline-primary" *ngIf="!item.isDone" (click)="markDone(item.appointmentId)">Mark Done</button>
+          </div>
+        </div>
+
+        <div class="card-footer bg-light text-center border-0">
+          <button class="btn btn-sm btn-outline-primary me-2" [routerLink]="['/details', item.appointmentId]">
+            <i class="fa fa-eye"></i> Voir
+          </button>
+
+
+          <button class="btn btn-sm btn-outline-danger" (click)="deleteAppointment(item.appointmentId)">
+            <i class="fa fa-trash"></i> Supprimer
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

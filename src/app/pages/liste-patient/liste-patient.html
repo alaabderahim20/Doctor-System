@@ -1,0 +1,55 @@
+<app-header></app-header>
+
+<div class="container">
+    <div class="page-content">
+        <h2>Patients List</h2>
+        
+        <div class="row justify-content-center mb-4">
+                    <div class="col-md-8">
+                    <div class="input-group">
+                        <input type="text" class="form-control form-control-lg shadow-sm rounded-pill" placeholder="🔍 Search a Patient ...">
+                        <button class="btn btn-primary btn-lg rounded-pill ms-n3" type="button" >
+                        <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+                    </div>
+                </div>
+        <div class="patients-grid">
+
+            <div *ngFor="let patient of patientList" class="patient-card">
+                <div class="patient-header">
+                    <h3>{{ patient.name }}</h3>
+                    <span class="patient-id">#{{ patient.patientId }}</span>
+                </div>
+                
+                <div class="patient-info">
+                    <div class="info-item">
+                        <span class="label">Age:</span>
+                        <span class="value">{{ patient.age }} years</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Gender:</span>
+                        <span class="value gender-badge"
+                                [class.male]="patient.gender?.toLowerCase() === 'male'"
+                                [class.female]="patient.gender?.toLowerCase() === 'female'">
+                            {{ patient.gender }}
+                        </span>
+
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Phone:</span>
+                        <span class="value">{{ patient.mobileNo }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">City:</span>
+                        <span class="value">{{ patient.city }}</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div *ngIf="patientList.length === 0" class="no-patients">
+                No patients found
+            </div>
+        </div>
+    </div>
+</div>

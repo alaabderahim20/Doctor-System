@@ -1,0 +1,22 @@
+<div class="comic-login-card">
+  <div class="card-header text-center">
+    <!-- Icône Doctor + texte -->
+    <h2>
+      <i class="fa fa-user-md "></i> Hello Doctor
+    </h2>
+    <hr>
+    <h3><i class="fa fa-user-circle"></i> Login</h3>
+  </div>
+
+  <form class="card-body">
+    <input [(ngModel)]="loginObj.userName" name="userName" type="text" placeholder="Username" required>
+    <input [(ngModel)]="loginObj.password" name="password" type="password" placeholder="Password" required>
+    <button type="submit" class="login-btn" (click)="onLogin()">
+      <i class="fa fa-sign-in"></i> Login
+    </button>
+  </form>
+
+  <div class="card-footer">
+    <p>Don't have an account? <a href="#">Sign up</a></p>
+  </div>
+</div>

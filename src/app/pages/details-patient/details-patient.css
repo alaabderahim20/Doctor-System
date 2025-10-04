@@ -1,0 +1,118 @@
+
+
+/* 🏥 Container principal */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* 🏷️ Titre principal */
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #0077b6;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+h2 i {
+  color: #00b4d8;
+}
+
+/* 🗂️ Card des détails */
+.card {
+  border: none;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 123, 255, 0.25);
+}
+
+.card-body {
+  padding: 30px;
+}
+
+/* 📌 Titre dans la carte */
+.card-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-left: 5px solid #00b4d8;
+  padding-left: 12px;
+  margin-bottom: 20px;
+}
+
+/* 📄 Paragraphes */
+.card-body p {
+  font-size: 1rem;
+  margin: 12px 0;
+  color: #444;
+}
+
+.card-body p strong {
+  display: inline-block;
+  min-width: 150px; /* largeur fixe pour aligner */
+  font-weight: 600;
+  color: #0077b6;
+}
+
+.card-body p {
+  font-size: 1rem;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;  
+}
+
+
+/* 🎖️ Badges personnalisés */
+.badge {
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.badge.bg-success {
+  background: linear-gradient(135deg, #38b000, #70e000);
+  color: #fff;
+}
+
+.badge.bg-secondary {
+  background: linear-gradient(135deg, #6c757d, #adb5bd);
+  color: #fff;
+}
+
+.badge.bg-warning {
+  background: linear-gradient(135deg, #ffba08, #faa307);
+  color: #222;
+}
+
+/* 🔄 Loader */
+.text-muted i {
+  font-size: 1.5rem;
+  color: #0077b6;
+}
+
+/* ✨ Animation d’apparition */
+.card {
+  animation: fadeInUp 0.6s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

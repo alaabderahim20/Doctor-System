@@ -1,0 +1,234 @@
+/* Container principal */
+.container.mt-5 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Titre principal */
+h2.text-center {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #2c5aa0 !important;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+h2 .fa-calendar-check {
+  color: #4a7bc9;
+  font-size: 2.2rem;
+}
+
+/* Boutons filtre */
+.text-center.mb-4 {
+  margin-bottom: 2rem !important;
+}
+
+.btn-outline-primary {
+  border: 2px solid #4a7bc9;
+  color: #4a7bc9;
+  font-weight: 500;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+
+.btn-outline-primary:hover {
+  background-color: #4a7bc9;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(74, 123, 201, 0.3);
+}
+
+.btn-outline-success {
+  border: 2px solid #28a745;
+  color: #28a745;
+  font-weight: 500;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #28a745;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* Grille des rendez-vous */
+.row.g-4 {
+  margin: 0 -12px;
+}
+
+/* Carte de rendez-vous */
+.appointment-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.appointment-card:hover {
+  transform: translateY(-5px);
+}
+
+.card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 20px !important;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15) !important;
+}
+
+.card-body {
+  padding: 2rem !important;
+}
+
+/* Avatar */
+.avatar .fa-user-circle {
+  color: #4a7bc9 !important;
+  transition: transform 0.3s ease;
+}
+
+.appointment-card:hover .avatar .fa-user-circle {
+  transform: scale(1.1);
+}
+
+/* Textes */
+h5.fw-bold {
+  color: #2c3e50;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.text-muted {
+  color: #6c757d !important;
+  font-size: 0.9rem;
+}
+
+p.mb-2 {
+  color: #495057;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.fa-clock {
+  color: #17a2b8 !important;
+}
+
+/* Boutons dans la carte */
+.widget-49-meeting-action {
+  margin-top: 1.5rem !important;
+}
+
+.btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  border-radius: 15px;
+  font-weight: 500;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  border: none;
+  box-shadow: 0 2px 4px rgba(40, 167, 69, 0.3);
+}
+
+.btn-outline-primary {
+  border: 2px solid #4a7bc9;
+  color: #4a7bc9;
+  background: transparent;
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(135deg, #4a7bc9 0%, #2c5aa0 100%);
+  color: white;
+  border-color: transparent;
+}
+
+/* Pied de carte */
+.card-footer {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+  padding: 1rem !important;
+  border-top: 1px solid #dee2e6 !important;
+}
+
+.card-footer .btn {
+  border-radius: 15px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.card-footer .btn-outline-primary {
+  border: 1px solid #4a7bc9;
+  color: #4a7bc9;
+}
+
+.card-footer .btn-outline-primary:hover {
+  background-color: #4a7bc9;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.card-footer .btn-outline-danger {
+  border: 1px solid #dc3545;
+  color: #dc3545;
+}
+
+.card-footer .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Animation pour les cartes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.appointment-card {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+.appointment-card:nth-child(1) { animation-delay: 0.1s; }
+.appointment-card:nth-child(2) { animation-delay: 0.2s; }
+.appointment-card:nth-child(3) { animation-delay: 0.3s; }
+.appointment-card:nth-child(n+4) { animation-delay: 0.4s; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  h2.text-center {
+    font-size: 2rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem !important;
+  }
+  
+  .text-center.mb-4 .btn {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .container.mt-5 {
+    padding: 0 10px;
+  }
+  
+  h2.text-center {
+    font-size: 1.75rem;
+  }
+  
+  .card-body {
+    padding: 1rem !important;
+  }
+}

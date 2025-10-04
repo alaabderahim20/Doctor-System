@@ -1,0 +1,240 @@
+<app-header></app-header>
+    <div class="dashboard-container">
+        
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <div class="header-left">
+                    <h1>Tableau de Bord</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Rechercher...">
+                        <i class="fa fa-search"></i>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3> {{ todaysTotalAppointments }} </h3>
+                        <p>Rendez-vous aujourd'hui</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>128</h3>
+                        <p>Patients ce mois</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>15 min</h3>
+                        <p>Retard moyen</p>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>4.8/5</h3>
+                        <p>Satisfaction patients</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content Area -->
+            <div class="content-area">
+                <!-- Upcoming Appointments -->
+                <div class="appointments-card">
+                    <div class="card-header">
+                        <h2>Prochains Rendez-vous</h2>
+                        <a href="#" class="view-all">Voir tout</a>
+                    </div>
+                    <div class="appointments-list">
+                        <div class="appointment-item">
+                            <div class="patient-info">
+                                <div class="patient-avatar">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <div class="patient-details">
+                                    <h4>Marie Lambert</h4>
+                                    <p>Consultation générale</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">
+                                <p>10:00 - 10:30</p>
+                                <span class="status confirmed">Confirmé</span>
+                            </div>
+                        </div>
+                        
+                        <div class="appointment-item">
+                            <div class="patient-info">
+                                <div class="patient-avatar">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <div class="patient-details">
+                                    <h4>Pierre Moreau</h4>
+                                    <p>Suivi cardiaque</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">
+                                <p>11:15 - 11:45</p>
+                                <span class="status confirmed">Confirmé</span>
+                            </div>
+                        </div>
+                        
+                        <div class="appointment-item">
+                            <div class="patient-info">
+                                <div class="patient-avatar">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <div class="patient-details">
+                                    <h4>Sophie Bernard</h4>
+                                    <p>Examen annuel</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">
+                                <p>14:00 - 14:45</p>
+                                <span class="status waiting">En attente</span>
+                            </div>
+                        </div>
+                        
+                        <div class="appointment-item">
+                            <div class="patient-info">
+                                <div class="patient-avatar">
+                                    <i class="fa fa-user"></i>
+                                </div>
+                                <div class="patient-details">
+                                    <h4>Jean Petit</h4>
+                                    <p>Résultats d'analyses</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">
+                                <p>16:30 - 17:00</p>
+                                <span class="status confirmed">Confirmé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notifications and Calendar -->
+                <div class="right-sidebar">
+                    <!-- Notifications -->
+                    <div class="notifications-card">
+                        <div class="card-header">
+                            <h2>Notifications</h2>
+                        </div>
+                        <div class="notifications-list">
+                            <div class="notification-item">
+                                <div class="notification-icon">
+                                    <i class="fa fa-calendar-plus"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <p>Nouveau rendez-vous pour demain</p>
+                                    <span>Il y a 10 min</span>
+                                </div>
+                            </div>
+                            
+                            <div class="notification-item">
+                                <div class="notification-icon">
+                                    <i class="fa fa-file-medical"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <p>Résultats d'analyses disponibles</p>
+                                    <span>Il y a 45 min</span>
+                                </div>
+                            </div>
+                            
+                            <div class="notification-item">
+                                <div class="notification-icon">
+                                    <i class="fa fa-xmark-circle"></i>
+                                </div>
+                                <div class="notification-content">
+                                    <p>Rendez-vous annulé</p>
+                                    <span>Il y a 2 heures</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calendar -->
+                    <div class="calendar-card">
+                        <div class="card-header">
+                            <h2>Calendrier</h2>
+                        </div>
+                        <div class="calendar">
+                            <div class="calendar-header">
+                                <i class="fa fa-chevron-left"></i>
+                                <h3>Septembre 2023</h3>
+                                <i class="fa fa-chevron-right"></i>
+                            </div>
+                            <div class="calendar-weekdays">
+                                <div>Lun</div>
+                                <div>Mar</div>
+                                <div>Mer</div>
+                                <div>Jeu</div>
+                                <div>Ven</div>
+                                <div>Sam</div>
+                                <div>Dim</div>
+                            </div>
+                            <div class="calendar-days">
+                                <div class="empty"></div>
+                                <div class="empty"></div>
+                                <div class="empty"></div>
+                                <div class="empty"></div>
+                                <div>1</div>
+                                <div>2</div>
+                                <div>3</div>
+                                <div>4</div>
+                                <div>5</div>
+                                <div>6</div>
+                                <div>7</div>
+                                <div>8</div>
+                                <div>9</div>
+                                <div>10</div>
+                                <div>11</div>
+                                <div>12</div>
+                                <div>13</div>
+                                <div class="today">14</div>
+                                <div>15</div>
+                                <div>16</div>
+                                <div>17</div>
+                                <div>18</div>
+                                <div>19</div>
+                                <div>20</div>
+                                <div>21</div>
+                                <div>22</div>
+                                <div>23</div>
+                                <div>24</div>
+                                <div>25</div>
+                                <div>26</div>
+                                <div>27</div>
+                                <div>28</div>
+                                <div>29</div>
+                                <div>30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
